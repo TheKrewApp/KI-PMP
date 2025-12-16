@@ -1,0 +1,112 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger Files
+*.pdb
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# debug information files
+*.dwo
+*.log
+
+# cmake	files
+CMakeFiles/
+CMakeCache.txt
+CMakeScripts/
+.cache/
+
+# cmake generated files
+CTestTestfile.cmake
+cmake_install.cmake
+
+# cmake build directories
+build/
+
+# ninja files
+.ninja_deps
+.ninja_log
+
+# cmake generated files
+Makefile
+cmake_install.cmake
+
+# LSP files
+*.compile_commands.json
+compile_commands.json
+
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# android
+*.aab
+*.apk
+
+app-example
+
